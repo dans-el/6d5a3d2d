@@ -1,0 +1,18 @@
+<div class="app">
+  <h1>Referral System</h1>
+
+  <div class="tabs">
+    <button class="tab" [class.active]="activeTab() === 'doctor'" (click)="setTab('doctor')">
+      Doctor
+    </button>
+    <button class="tab" [class.active]="activeTab() === 'patient'" (click)="setTab('patient')">
+      Patient
+    </button>
+  </div>
+
+  @if (activeTab() === 'doctor') {
+    <app-doctor-view />
+  } @else {
+    <app-patient-view />
+  }
+</div>
